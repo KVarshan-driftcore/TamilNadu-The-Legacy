@@ -1,0 +1,146 @@
+.site-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: #ffffff;
+    color: #1f2933;
+    line-height: 1.6;
+}
+
+header {
+    border-bottom: 1px solid #e5e7eb;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.site-title {
+    margin: 0;
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+main {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.intro h2 {
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 16px;
+}
+
+.intro p {
+    font-size: 16px;
+    color: #4b5563;
+    margin-bottom: 40px;
+}
+
+section {
+    margin-top: 80px;
+}
+
+.overview,
+.focus {
+    text-align: left;
+}
+
+.overview h3,
+.focus h3,
+.purpose h3,
+.sources h3 {
+    font-size: 20px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 6px;
+}
+
+.overview ul,
+.focus ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.overview li,
+.focus li {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.purpose {
+    text-align: left;
+}
+
+.purpose p {
+    font-size: 16px;
+    color: #374151;
+}
+
+.sources {
+    text-align: left;
+}
+
+.sources p {
+    font-size: 15px;
+    color: #374151;
+}
+
+.note {
+    margin-top: 60px;
+    font-size: 14px;
+    color: #6b7280;
+    text-align: center;
+}
+
+footer {
+    border-top: 1px solid #e5e7eb;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 18px 10px;
+    border-bottom: 1px solid #e5e7eb;
+    background-color: #ffffff;
+}
+
+.main-nav a {
+    text-decoration: none;
+    font-size: 15px;
+    color: #374151;
+    font-weight: 500;
+    position: relative;
+}
+
+.main-nav a:hover {
+    color: #111827;
+}
+
+.main-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
+    background-color: #111827;
+    transition: width 0.3s ease;
+}
+
+.main-nav a:hover::after {
+    width: 100%;
+}
+
